@@ -1,0 +1,38 @@
+{
+  "name": "Błędy Kurierów - GLS Wrocław / PP Prusice",
+  "short_name": "Błędy Kurierów",
+  "description": "System zarządzania zgłoszeniami błędów kurierów - synchronizacja między biurami",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#1e40af",
+  "theme_color": "#2563eb",
+  "lang": "pl",
+  "dir": "ltr",
+  "categories": ["business", "productivity"],
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Nowe zgłoszenie",
+      "short_name": "Nowe",
+      "description": "Utwórz nowe zgłoszenie błędu",
+      "url": "./?action=new",
+      "icons": [{ "src": "icon.svg", "sizes": "any" }]
+    },
+    {
+      "name": "Lista zgłoszeń",
+      "short_name": "Zgłoszenia",
+      "description": "Przeglądaj wszystkie zgłoszenia",
+      "url": "./?view=reports",
+      "icons": [{ "src": "icon.svg", "sizes": "any" }]
+    }
+  ]
+}
